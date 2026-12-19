@@ -188,4 +188,6 @@ Ensure that the required testing dependencies are installed.
 
 ## Author
 
-Developed as a project demonstrating web application development, banking API integration, and multi-agent automation.
+**NARMADHA SREE S**
+
+Developed ComfyBank AI, a simulated multi-agent banking application demonstrating Python backend development, REST API integration, database management, JWT authentication, and AI agent-based request routing.
